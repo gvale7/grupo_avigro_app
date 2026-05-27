@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1050242132031",
+    "project_id": "grupo-avigro",
+    "storage_bucket": "grupo-avigro.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1050242132031:android:cfde7de98c33430ee1b08a",
+        "android_client_info": {
+          "package_name": "com.example.grupo_avigro_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdEhKaE230m3xALieKSyjVjSukMm5aTuA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
